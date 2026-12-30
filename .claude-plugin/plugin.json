@@ -1,0 +1,7 @@
+{
+  "name": "handoff-coach",
+  "version": "0.1.0",
+  "description": "Coaches busy professionals through handing a job to AI: picks the right level (one-off, reusable skill, workflow, schedule or agent) and writes the brief, with test cases.",
+  "author": { "name": "CareerJobs4Life" },
+  "license": "MIT"
+}
